@@ -1,33 +1,22 @@
-Hi, I’m Aysan Saberi.
+# Hi, I'm Aysan.
 
-I have a background in cybersecurity with a focus on network security and penetration testing.
+I work in information security management (ISMS), with an interest in network security, infrastructure hardening, and web application security.
 
-### Background
-- Bachelor’s project in penetration testing
-- Certifications:
-  - Network+
-  - Security+
-  - CEH
-- Experience with academic and lab-based penetration testing projects
+My bachelor's project focused on practical web application security assessment. I'm currently building on that experience and developing my technical security skills.
 
-### Currently Learning
-- Python (security scripting and automation)
-- Fortinet security track (FCA, FCP, FCX)
+### Focus areas
 
-### Skills
-- Network security fundamentals
-- Penetration testing (academic/lab environments)
-- Firewall and NGFW concepts (FortiGate)
-- Python for security tasks
+- ISMS and ISO 27001
+- Network security and infrastructure hardening
+- Web and API security
+- Python for security automation
 
-### Tools
-- Nmap
-- Metasploit
-- Burp Suite
-- Wireshark
+### Skills & tools
 
-### Projects
-Some projects are academic or lab-based and are not publicly available.
+- Network+, Security+, and CEH study and training
+- Firewall and FortiGate fundamentals
+- Burp Suite, Nmap, Wireshark, and Metasploit
 
 ### Contact
-Email: saberi.aysan7@gmail.com
+
+saberi.aysan7@gmail.com
